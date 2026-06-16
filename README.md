@@ -127,7 +127,7 @@ Git · Docker · Linux
 
 ## 📫 Contact
 
-📧 se1106@jbnu.ac.kr
+📧 zohijin-k@gmail.com
 
 ---
 

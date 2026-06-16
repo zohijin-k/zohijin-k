@@ -1,42 +1,83 @@
 # 👋 Hi, I'm Ijin Zoh
 
-🎓 Computer Science Student @ Jeonbuk National University
+🎓 Computer Science Student at Jeonbuk National University
 
-🔬 Undergraduate Researcher @ VILab (Visual Intelligence Laboratory)
+🔬 Undergraduate Researcher at VILab (Visual Intelligence Laboratory)
 
-Building AI products that solve real-world problems through intuitive user experiences.
+I am interested in building AI-powered products that solve real-world problems through intuitive user experiences.
+
+Currently exploring Computer Vision, AI Agents, and Human-AI Interaction.
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🎤 SpeakUp
+
 AI-based Presentation Coaching Platform
 
 🏆 University Competition Bronze Prize
 
-React · TypeScript · Vite
+- Presentation analysis and personalized feedback
+- AI-powered coaching experience
+- Speech performance visualization
+
+**Tech:** React · TypeScript · Vite
+
+---
+
+### 💬 Toss-Talk
+
+AI-powered Emotional Care Platform
+
+🏆 University Hackathon Excellence Award
+
+- AI emotional conversation experience
+- Emotion visualization and tracking
+- Interactive stress relief system
+
+**Tech:** React · JavaScript · AI
+
+---
 
 ### ✈️ TRIPICK
+
 Personalized Travel Recommendation Platform
 
-Tourism Data Competition Project
+🚧 Tourism Data Competition Project
 
-React · JavaScript · FastAPI
+- Personalized destination recommendations
+- Travel planning support
+- AI-driven tourism experience
+
+**Tech:** React · JavaScript · FastAPI
+
+---
 
 ### 🧠 TOKI
+
 AI Learning Flow Orchestration Platform
 
-Startup-oriented AI productivity service
+🚧 Startup Project
 
-React · TypeScript · AI Agents
+- Assignment and schedule extraction
+- Learning workflow management
+- AI-powered productivity support
+
+**Tech:** React · TypeScript · AI Agents
+
+---
 
 ### 🔬 PRISM
+
 Paper Reproduction & Implementation Specification Manager
 
-Research reproducibility & paper-code analysis platform
+- Research paper analysis
+- Repository understanding
+- Paper-code comparison
+- Reproducibility support
 
-React · TypeScript · FastAPI · Python
+**Tech:** React · TypeScript · FastAPI · Python
 
 ---
 
@@ -52,20 +93,25 @@ React · TypeScript · FastAPI · Python
 
 ## 🛠 Tech Stack
 
-**Languages**
+### Languages
+
 Python · TypeScript · JavaScript · C++
 
-**Frontend**
+### Frontend
+
 React · Vite
 
-**Backend**
+### Backend
+
 FastAPI
 
-**AI / CV**
+### AI / Computer Vision
+
 PyTorch · OpenCV
 
-**Tools**
-Git · Docker · Figma
+### Tools
+
+Git · Docker · Linux
 
 ---
 
@@ -74,16 +120,15 @@ Git · Docker · Figma
 - Visual Saliency Detection
 - Superpixel-based Image Analysis
 - U-Net Segmentation
-- AI Product Development
+- AI-powered Service Development
+- Multi-Agent Systems
 
 ---
 
 ## 📫 Contact
 
-📧 zohijin.k@gmail.com
-
-🐙 @zohijin-k
+📧 se1106@jbnu.ac.kr
 
 ---
 
-*"Building AI products people actually want to use."*
+*"Building AI products that people actually want to use."*

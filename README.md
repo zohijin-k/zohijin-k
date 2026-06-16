@@ -1,171 +1,117 @@
-👋 Hi, I’m Ijin Zoh
+# 👋 Hi, I'm Ijin Zoh
 
-🎓 Computer Science Student at Jeonbuk National University
+🎓 Computer Science Student at Jeonbuk National University  
 🔬 Undergraduate Researcher at VILab (Visual Intelligence Laboratory)
 
-I am interested in building AI-powered services that solve real-world problems through intuitive user experiences.
+I am interested in building AI-powered products that solve real-world problems through intuitive user experiences.
 
-⸻
+Currently exploring Computer Vision, AI Agents, and Human-AI Interaction.
 
-🚀 Featured Projects
+---
 
-🔬 PRISM
+## 🚀 Featured Projects
 
-Paper Reproduction & Implementation Specification Manager
+### ✈️ TRIPICK
+Personalized Travel Recommendation Platform
 
-AI-powered research implementation assistant that analyzes academic papers, extracts implementation details, compares them with source code, and maps code evidence back to paper sections.
+- Tourism Data Competition Project
+- AI-based travel recommendation experience
+- Personalized destination discovery
+- Travel planning and itinerary support
 
-Key Features
+**Tech Stack:** React · JavaScript · FastAPI · AI
 
-* PDF Parsing & Section Detection
-* Research Component Extraction
-* Repository Analysis
-* Paper-Code Comparison
-* Paper-Code Mapping
-* Korean Research Summarization
-* Reproducibility Gap Detection
+---
 
-Tech Stack
-
-React · TypeScript · FastAPI · Python
-
-🔗 Repository: PRISM
-
-⸻
-
-🎤 SpeakUp
+### 🎤 SpeakUp
 
 AI-based Presentation Coaching Platform
 
-🏆 2026 University Competition Bronze Prize
+🏆 University Competition Bronze Prize
 
-Features
+- Presentation analysis and feedback
+- Personalized coaching experience
+- Speech performance visualization
+- AI-powered presentation improvement
 
-* Presentation analysis and feedback system
-* Personalized coaching experience
-* Presentation performance visualization
-* Frontend Development (React, Vite)
+**Tech Stack:** React · TypeScript · Vite
 
-Tech Stack
+---
 
-React · Vite · TypeScript
+### 🧠 TOKI
 
-🔗 Repository: SpeakUp
+AI Learning Flow Orchestration Platform
 
-⸻
+- AI-powered academic workflow management
+- Automatic assignment and schedule extraction
+- Learning flow maintenance system
+- Multi-tool orchestration experience
 
-💬 Toss-Talk
+**Tech Stack:** React · TypeScript · AI Agents
 
-Emotion Care Service with AI Chat and Interactive Stress Relief
+---
 
-🏆 2025 University Hackathon Excellence Award
+### 🔬 PRISM
 
-Features
+Paper Reproduction & Implementation Specification Manager
 
-* AI emotional conversation experience
-* Emotion change visualization
-* Emotion disposal interaction
-* Garden mini game
-* Stress relief game
+- Research paper analysis
+- Repository understanding
+- Paper-code comparison
+- Reproducibility support system
 
-Tech Stack
+**Tech Stack:** React · TypeScript · FastAPI · Python
 
-React · AI Chatbot · Data Visualization
+---
 
-🔗 Repository: Toss-Talk
+## 🔍 Research Interests
 
-⸻
+- Computer Vision
+- Visual Saliency Detection
+- Image Segmentation
+- Human-AI Interaction
+- AI Agent Systems
 
-🚧 Projects In Development
+---
 
-✈️ TRIPICK
+## 🛠 Tech Stack
 
-Tourism Route Creation & Exploration Platform
+### Languages
 
-Tourism data competition project that enables users to create travel routes, complete routes created by others, and contribute experience data back into a community ranking ecosystem.
+Python · JavaScript · TypeScript · C++
 
-Features
+### Frontend
 
-* User-generated travel routes
-* Route completion tracking
-* Ranking-based exploration
-* Tourism data utilization
-* Community-driven recommendations
+React · Vite
 
-🏆 Tourism Data Competition Project
+### Backend
 
-⸻
+FastAPI
 
-💡 Startup & Product Concepts
+### AI / Computer Vision
 
-📚 TOKI
+PyTorch · OpenCV
 
-AI-powered Learning Flow Management Platform
+### Tools
 
-Startup-oriented product concept designed to help students maintain learning flow by automatically organizing academic information and reducing context switching.
+Git · Docker · Linux
 
-Features
+---
 
-* Assignment and schedule extraction
-* Learning flow maintenance
-* Academic productivity support
-* AI-based task organization
+## 📚 Current Focus
 
-🚀 Startup Competition Project
+- Visual Saliency Detection
+- Superpixel-based Image Analysis
+- U-Net Segmentation
+- AI-powered Service Development
+- Multi-Agent Systems
 
-⸻
+---
 
-🔬 Research Interests
+## 📫 Contact
 
-* Computer Vision
-* Visual Saliency Detection
-* Image Segmentation
-* Human-AI Interaction
-* AI Service Design
+GitHub: https://github.com/zohijin-k
 
-⸻
+---
 
-🛠 Tech Stack
-
-Frontend
-
-* React
-* Vite
-* JavaScript
-* TypeScript
-* Tailwind CSS
-
-AI & Data
-
-* Python
-* OpenAI API
-* Computer Vision
-* Deep Learning
-
-Tools
-
-* Git
-* GitHub
-* VS Code
-* Figma
-
-⸻
-
-📈 Current Focus
-
-* Visual Saliency Detection
-* Superpixel-based Image Analysis
-* U-Net Segmentation
-* Research Reproducibility Tools
-* AI Product Development
-
-⸻
-
-📫 Contact
-
-GitHub: @zohijin-k
-Email: zohijin.k@gmail.com
-
-⸻
-
-Building AI services that are useful, intuitive, and human-centered.
+*"Building AI products that people actually want to use."*

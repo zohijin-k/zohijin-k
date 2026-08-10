@@ -12,6 +12,23 @@ Currently exploring Computer Vision, AI Agents, and Human-AI Interaction.
 
 ## 🚀 Featured Projects
 
+### 📦 EAAI — Export Agent AI
+
+AI Export Decision Support Platform powered by Public Data & AI Agents
+
+🏆 제14회 산업통상부 공공데이터 활용 공모전 우수상 (Excellence Award)
+
+- Export suitability scoring based on K-SURE country risk data
+- Multi-agent decision pipeline (Market · Risk · Regulation · Strategy)
+- AI Reviewer agent that cross-validates generated strategies
+- Country recommendation with roadmap & PDF report
+
+**Tech:** Python · FastAPI · React · TypeScript · AI Agents
+
+🔗 [Live Service](https://eaai-one.vercel.app)
+
+---
+
 ### 🎤 SpeakUp
 
 AI-based Presentation Coaching Platform
@@ -44,7 +61,7 @@ AI-powered Emotional Care Platform
 
 Personalized Travel Recommendation Platform
 
-🚧 Tourism Data Competition Project
+🚧 관광데이터 활용 공모전 (Tourism Data Utilization Competition)
 
 - Personalized destination recommendations
 - Travel planning support

@@ -71,20 +71,6 @@ Personalized Travel Recommendation Platform
 
 ---
 
-### 🧠 TOKI
-
-AI Learning Flow Orchestration Platform
-
-🚧 Startup Project
-
-- Assignment and schedule extraction
-- Learning workflow management
-- AI-powered productivity support
-
-**Tech:** React · TypeScript · AI Agents
-
----
-
 ### 🔬 PRISM
 
 Paper Reproduction & Implementation Specification Manager

@@ -47,7 +47,7 @@ AI-based Presentation Coaching Platform
 
 AI-powered Emotional Care Platform
 
-🏆 University Hackathon Excellence Award
+🏆 2025 오픈소스 SW 아이디어 해커톤 우수상 (Jeonbuk Regional OSS Hackathon Excellence Award)
 
 - AI emotional conversation experience
 - Emotion visualization and tracking

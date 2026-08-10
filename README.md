@@ -33,7 +33,7 @@ AI Export Decision Support Platform powered by Public Data & AI Agents
 
 AI-based Presentation Coaching Platform
 
-🏆 University Competition Bronze Prize
+🏆 2026 전북대학교 SW경진대회 장려상 (JBNU SW Competition Encouragement Award)
 
 - Presentation analysis and personalized feedback
 - AI-powered coaching experience

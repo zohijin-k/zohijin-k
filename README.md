@@ -3,4 +3,5 @@
 AI Engineer · Computer Vision Researcher
 
 🔬 VILab, Jeonbuk National University · 📍 Jeonju, Korea
+
 📫 zohijin.k@gmail.com

@@ -1,7 +1,7 @@
 # 안녕하세요, 조이진입니다.
 
-AI Engineer · Computer Vision Researcher
+AI Engineer 
 
-🔬 VILab, Jeonbuk National University · 📍 Jeonju, Korea
+🏫 Jeonbuk National University · 📍 Jeonju, Korea
 
-📫 zohijin.k@gmail.com
+📫 se1106@jbnu.ac.kr
